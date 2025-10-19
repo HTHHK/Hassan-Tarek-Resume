@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hassan Tarek – Professional Resume</title>
+  <style>
+    :root {
+      --primary: #005f73;
+      --secondary: #0a9396;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+    body { background-color: var(--bg); color: var(--text); line-height: 1.7; }
+
+    .container { max-width: 1000px; margin: 40px auto; background: var(--card-bg); border-radius: var(--radius); box-shadow: 0 8px 24px rgba(0,0,0,0.05); overflow: hidden; }
+
+    header { display: flex; align-items: center; justify-content: space-between; padding: 30px; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #fff; }
+    header .info h1 { font-size: 28px; font-weight: 700; letter-spacing: 0.5px; }
+    header .info p { font-size: 15px; opacity: 0.95; }
+    header small { font-size: 13px; display: block; margin-top: 5px; }
+
+    .controls { display: flex; gap: 10px; }
+    .btn { background: #fff; color: var(--primary); padding: 6px 14px; border-radius: 8px; border: none; cursor: pointer; font-weight: 600; transition: 0.3s; }
+    .btn:hover { background: var(--secondary); color: #fff; }
+
+    main { display: flex; flex-direction: column; gap: 25px; padding: 30px; }
+
+    section { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+    h2 { color: var(--primary); font-size: 21px; border-left: 4px solid var(--secondary); padding-left: 10px; margin-bottom: 10px; font-weight: 700; }
+    ul { list-style: none; }
+    ul li { margin-bottom: 8px; color: var(--muted); font-size: 15px; }
+
+    .skills span { background: #e0f2fe; color: #003554; padding: 6px 10px; border-radius: 8px; margin: 4px; display: inline-block; font-size: 14px; font-weight: 500; }
+
+    footer { background: #f1f5f9; padding: 16px 30px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--muted); }
+    footer .socials a { margin-left: 10px; text-decoration: none; color: var(--primary); font-size: 20px; transition: 0.3s; }
+    footer .socials a:hover { color: var(--secondary); }
+
+    [dir="rtl"] { direction: rtl; }
+    [dir="rtl"] header { flex-direction: row-reverse; }
+    [dir="rtl"] .btn { font-family: 'Tajawal', sans-serif; }
+
+    @media(max-width: 850px) { section { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="info">
+        <h1>Hassan Tarek Hussien</h1>
+        <p>Pharmacist | Healthcare Quality Management (MQM) Specialist</p>
+        <small>📧 hassantarekhussien00@gmail.com | 📞 01221721852 | 📍 Alexandria, Egypt</small>
+      </div>
+      <div class="controls">
+        <button class="btn" onclick="setLang('en')">English</button>
+        <button class="btn" onclick="setLang('ar')">العربية</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- English Version -->
+      <div id="en">
+        <section>
+          <div>
+            <h2>Summary</h2>
+            <p>Motivated pharmacist with a strong background in healthcare quality, risk management, infection prevention, and patient safety. Seeking to apply my experience in hospital quality departments and contribute to accreditation readiness and patient care excellence.</p>
+
+            <h2>Work Experience</h2>
+            <ul>
+              <li><b>Community Pharmacist</b> — Abu El Abbas Pharmacy (Jun 2023 – Present)</li>
+              <li><b>Community Pharmacist</b> — El Kobtan Compounding Pharmacy (Jun 2022 – May 2023)</li>
+              <li><b>Community Pharmacist (Trainee)</b> — Sammy Ghanem Pharmacy (Jun 2019 – Sep 2019)</li>
+              <li><b>Community Pharmacist (Trainee)</b> — Elsayala Pharmacy (Jun 2018 – Sep 2018)</li>
+            </ul>
+
+            <h2>Education</h2>
+            <ul>
+              <li><b>Bachelor of Pharmacy</b> — Alexandria University (2017 – 2022). Grade: Excellent (GPA 91.6%)</li>
+              <li><b>Master of Healthcare Quality Management (MQM – PQI)</b> — Arab Academy (Ongoing)</li>
+            </ul>
+
+            <h2>Certifications & Professional Development</h2>
+            <ul>
+              <li><b>AI Course</b> – AI Smart Academy (Sep 2025 – Oct 2025)</li>
+              <li><b>Healthcare Quality Internship</b> – Kaizen Healthcare, Zamzam Hospital (Jul 2025 – Oct 2025)</li>
+              <li>Super Community Pharmacist Diploma – Level 2, Pharmacademy (Jan 2024 – Jul 2024)</li>
+              <li>Super Community Pharmacist Diploma – Level 1, Pharmacademy (Aug 2022 – Nov 2022)</li>
+              <li>Emergency Medicine Technician – University of Colorado Denver (Coursera)</li>
+              <li>Stories of Infection – Stanford University (Coursera)</li>
+              <li>Infection Prevention – University of North Carolina (Coursera)</li>
+            </ul>
+
+            <h2>Skills</h2>
+            <div class="skills">
+              <span>Patient Safety</span><span>Clinical Auditing</span><span>Risk Management</span>
+              <span>Infection Prevention</span><span>Quality Improvement</span>
+              <span>Pharmacy Dispensing</span><span>Communication</span><span>MS Office</span>
+            </div>
+
+            <h2>Languages</h2>
+            <ul>
+              <li>Arabic — Native</li>
+              <li>English — Professional Proficiency</li>
+            </ul>
+          </div>
+
+          <aside>
+            <h2>Contact Links</h2>
+            <p><a href="https://iwtsp.com/201221721852" target="_blank">WhatsApp</a></p>
+            <p><a href="https://www.linkedin.com/in/hassan-tarek-74b230319" target="_blank">LinkedIn</a></p>
+            <p><a href="https://www.facebook.com/share/1DGT6Eq5Zd/" target="_blank">Facebook</a></p>
+          </aside>
+        </section>
+      </div>
+
+      <!-- Arabic Version -->
+      <div id="ar" style="display:none" dir="rtl">
+        <section>
+          <div>
+            <h2>الملخص المهني</h2>
+            <p>صيدلي ذو خبرة في جودة الرعاية الصحية وسلامة المرضى وإدارة المخاطر والوقاية من العدوى. أسعى لتطبيق خبرتي في أقسام الجودة بالمستشفيات والمساهمة في تحسين الأداء والاستعداد للاعتماد.</p>
+
+            <h2>الخبرات العملية</h2>
+            <ul>
+              <li><b>صيدلي مجتمعي</b> — صيدلية أبو العباس (يونيو 2023 – حتى الآن)</li>
+              <li><b>صيدلي مجتمعي</b> — صيدلية الركبتان لتركيب الأدوية (يونيو 2022 – مايو 2023)</li>
+              <li><b>صيدلي متدرب</b> — صيدلية سامي غانم (يونيو 2019 – سبتمبر 2019)</li>
+              <li><b>صيدلي متدرب</b> — صيدلية السيالة (يونيو 2018 – سبتمبر 2018)</li>
+            </ul>
+
+            <h2>التعليم</h2>
+            <ul>
+              <li><b>بكالوريوس الصيدلة</b> — جامعة الإسكندرية (2017 – 2022) بتقدير امتياز (91.6%)</li>
+              <li><b>ماجستير إدارة جودة الرعاية الصحية (MQM – PQI)</b> — الأكاديمية العربية (جارٍ الدراسة)</li>
+            </ul>
+
+            <h2>الدورات والتطوير المهني</h2>
+            <ul>
+              <li><b>دورة الذكاء الاصطناعي</b> – أكاديمية AI Smart (سبتمبر 2025 – أكتوبر 2025)</li>
+              <li><b>تدريب جودة الرعاية الصحية</b> – شركة كايزن للرعاية الصحية، مستشفى زمزم (يوليو 2025 – أكتوبر 2025)</li>
+              <li>دبلوم الصيدلي المجتمعي المحترف – المستوى الثاني (Pharmacademy)</li>
+              <li>دبلوم الصيدلي المجتمعي المحترف – المستوى الأول (Pharmacademy)</li>
+              <li>تخصص فني طب الطوارئ – جامعة كولورادو دنفر (Coursera)</li>
+              <li>قصص من علم العدوى – جامعة ستانفورد (Coursera)</li>
+              <li>الوقاية من العدوى – جامعة نورث كارولينا (Coursera)</li>
+            </ul>
+
+            <h2>المهارات</h2>
+            <div class="skills">
+              <span>سلامة المرضى</span><span>التدقيق الإكلينيكي</span><span>إدارة المخاطر</span>
+              <span>الوقاية من العدوى</span><span>تحسين الجودة</span>
+              <span>الصيدلة المجتمعية</span><span>التواصل</span><span>حزم Microsoft</span>
+            </div>
+
+            <h2>اللغات</h2>
+            <ul>
+              <li>العربية — اللغة الأم</li>
+              <li>الإنجليزية — مستوى احترافي</li>
+            </ul>
+          </div>
+
+          <aside>
+            <h2>روابط التواصل</h2>
+            <p><a href="https://iwtsp.com/201221721852" target="_blank">واتس آب</a></p>
+            <p><a href="https://www.linkedin.com/in/hassan-tarek-74b230319" target="_blank">لينكدإن</a></p>
+            <p><a href="https://www.facebook.com/share/1DGT6Eq5Zd/" target="_blank">فيسبوك</a></p>
+          </aside>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2025 Hassan Tarek – All Rights Reserved</span>
+      <div class="socials">
+        <a href="https://iwtsp.com/201221721852" target="_blank">💬</a>
+        <a href="https://www.linkedin.com/in/hassan-tarek-74b230319" target="_blank">🔗</a>
+        <a href="https://www.facebook.com/share/1DGT6Eq5Zd/" target="_blank">📘</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang){
+      const en = document.getElementById('en');
+      const ar = document.getElementById('ar');
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      en.style.display = lang === 'en' ? 'block' : 'none';
+      ar.style.display = lang === 'ar' ? 'block' : 'none';
+    }
+  </script>
+</body>
+</html>
